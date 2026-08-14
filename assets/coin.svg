@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <radialGradient id="coinGold" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF59D"/>
+      <stop offset="35%" stop-color="#FBC02D"/>
+      <stop offset="70%" stop-color="#F57F17"/>
+      <stop offset="100%" stop-color="#BF360C"/>
+    </radialGradient>
+    <linearGradient id="coinRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="50%" stop-color="#FF8F00"/>
+      <stop offset="100%" stop-color="#795548"/>
+    </linearGradient>
+    <filter id="coinShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Outer coin body -->
+  <circle cx="50" cy="50" r="45" fill="url(#coinGold)" stroke="url(#coinRim)" stroke-width="4" filter="url(#coinShadow)"/>
+  
+  <!-- Outer Beaded Pattern -->
+  <circle cx="50" cy="50" r="39" fill="none" stroke="#FFF8E1" stroke-width="1.5" stroke-dasharray="3 3"/>
+  
+  <!-- Inner Rim -->
+  <circle cx="50" cy="50" r="32" fill="none" stroke="#E65100" stroke-width="2"/>
+  
+  <!-- Ashoka Chakra / Lotus Heritage Motif Center -->
+  <g transform="translate(50,50)">
+    <!-- 8 Lotus petals -->
+    <path d="M0,-28 Q6,-15 0,-8 Q-6,-15 0,-28 Z" fill="#FFE082" stroke="#E65100" stroke-width="0.8"/>
+    <path d="M0,28 Q6,15 0,8 Q-6,15 0,28 Z" fill="#FFE082" stroke="#E65100" stroke-width="0.8"/>
+    <path d="M-28,0 Q-15,6 -8,0 Q-15,-6 -28,0 Z" fill="#FFE082" stroke="#E65100" stroke-width="0.8"/>
+    <path d="M28,0 Q15,6 8,0 Q15,-6 28,0 Z" fill="#FFE082" stroke="#E65100" stroke-width="0.8"/>
+    
+    <path d="M-20,-20 Q-10,-10 -6,-6 Q-10,-10 -20,-20 Z" stroke="#FFE082" stroke-width="2"/>
+    <path d="M20,-20 Q10,-10 6,-6 Q10,-10 20,-20 Z" stroke="#FFE082" stroke-width="2"/>
+    <path d="M-20,20 Q-10,10 -6,6 Q-10,10 -20,20 Z" stroke="#FFE082" stroke-width="2"/>
+    <path d="M20,20 Q10,10 6,6 Q10,10 20,20 Z" stroke="#FFE082" stroke-width="2"/>
+    
+    <!-- Central Emblem Circle -->
+    <circle cx="0" cy="0" r="10" fill="#FFE082" stroke="#BF360C" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="4" fill="#BF360C"/>
+  </g>
+</svg>
